@@ -1,8 +1,8 @@
 {
-  "version": "1.2.3",
+  "version": "1.2.4",
   "mandatory": true,
   "package_type": "code-only",
-  "release_notes": "Code-only update; existing portable Python and FFmpeg runtime is preserved",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v1.2.3/XADRAN-CodeUpdate-v1.2.3.zip",
-  "sha256": "91b7f1c0247c1843e4833221a273d9d7f124dea82de897471da3ef7f4e6e94b8"
+  "release_notes": "Fallback downloads now select the best available video and audio streams",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v1.2.4/XADRAN-CodeUpdate-v1.2.4.zip",
+  "sha256": "d4f65cf32d3cf871ef7512c0035a1dfe14e02a296e7eaddd70e3f3753f51c1a5"
 }
