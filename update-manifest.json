@@ -1,8 +1,8 @@
 {
-  "sha256": "fd96752a416b53b86ee6204d6d285ebe5fa8a8a356f32af73b1f5e4ec72499f7",
-  "version": "2.3.4",
+  "release_notes": "Fix common shell header alignment and verify identical background, font and header geometry across downloader and public tabs",
   "mandatory": true,
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.3.4/XADRAN-Code-v2.3.4.zip",
-  "release_notes": "Use one common header, navigation, footer and theme shell across downloader and public tabs",
+  "version": "2.3.5",
+  "sha256": "6dd9a68d43910f5eaa3c30835646d4754d92143e124ae399a09fed1a9006cecc",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.3.5/XADRAN-Code-v2.3.5.zip",
   "package_type": "code-only"
 }
