@@ -1,8 +1,8 @@
 {
-  "mandatory": true,
-  "sha256": "20709da59a6cf02f317df87beb32b5304015b14b77a47dd3214147469e0165ec",
   "package_type": "code-only",
-  "version": "2.2.6",
-  "release_notes": "Add Private File Sharer product and compact Products cards",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.2.6/XADRAN-Code-v2.2.6.zip"
+  "release_notes": "Use compact Products-style spacing across all public pages while retaining downloader colors",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.2.7/XADRAN-Code-v2.2.7.zip",
+  "version": "2.2.7",
+  "mandatory": true,
+  "sha256": "a2e19df574c4585d1d180d834fc74612190181cf763d177563811085a29b3b7a"
 }
