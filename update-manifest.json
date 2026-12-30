@@ -1,8 +1,8 @@
 {
-  "version": "2.3.8",
+  "version": "2.3.9",
   "mandatory": true,
-  "release_notes": "Unify clipper header, footer and current-tab flow; improve YouTube preview error handling.",
+  "release_notes": "Use a neutral supported-URL placeholder, add one-click URL clearing, and keep clipper entry stable.",
   "package_type": "code-only",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.3.8/XADRAN-Code-v2.3.8.zip",
-  "sha256": "2e312fc35521a370b72cb2498d499fd4d1b00f519cd738def2d98267386327b0"
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.3.9/XADRAN-Code-v2.3.9.zip",
+  "sha256": "858f1f5509a70fa0cc61c82ea47efff9e24f353052cec76429a23a0cab832ba9"
 }
