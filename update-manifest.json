@@ -1,8 +1,8 @@
 {
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.1.9/XADRAN-Code-v2.1.9.zip",
   "package_type": "code-only",
+  "version": "2.2.0",
+  "release_notes": "Move local processing message into a clearer privacy trust line",
   "mandatory": true,
-  "release_notes": "Products, About, Contact, Privacy Policy, Terms and How to use pages",
-  "version": "2.1.9",
-  "sha256": "bc39fa0c485dbafbced1ec3325158cce266355e6b89fe7d9fc419fa489c77b8f"
+  "sha256": "2af8051fd934f0faae59629d39f7e2d56f7936ab515db504ec7320376aa78790",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.2.0/XADRAN-Code-v2.2.0.zip"
 }
