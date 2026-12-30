@@ -1,8 +1,8 @@
 {
-  "version": "1.2.4",
   "mandatory": true,
+  "version": "2.1.1",
   "package_type": "code-only",
-  "release_notes": "Fallback downloads now select the best available video and audio streams",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v1.2.4/XADRAN-CodeUpdate-v1.2.4.zip",
-  "sha256": "d4f65cf32d3cf871ef7512c0035a1dfe14e02a296e7eaddd70e3f3753f51c1a5"
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.1.1/XADRAN-Code-v2.1.1.zip",
+  "release_notes": "White workspace code-only update; runtimes preserved",
+  "sha256": "d56ca9974a45065f6dd32924f60c89a62e5af7e566a562232cc8d5c0e084c051"
 }
