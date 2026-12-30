@@ -1,8 +1,8 @@
 {
-  "mandatory": true,
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.2.2/XADRAN-Code-v2.2.2.zip",
-  "version": "2.2.2",
+  "release_notes": "Refresh Products page colors, responsive card layout and vector product icons",
   "package_type": "code-only",
-  "sha256": "f22a928d3c8691fee5f85953220320c64e7d9313c5b6a3c54fed5b3e7a614830",
-  "release_notes": "Add category-based Coming soon catalog for creator, document, image, label, spreadsheet, trading and utility tools"
+  "mandatory": true,
+  "sha256": "292bed3179b9b4d4545de7cd2f47a0fcd4319e2287e13ac3e40be5d895adfa13",
+  "version": "2.2.3",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.2.3/XADRAN-Code-v2.2.3.zip"
 }
