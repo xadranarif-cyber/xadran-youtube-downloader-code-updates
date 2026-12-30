@@ -1,8 +1,8 @@
 {
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.1.8/XADRAN-Code-v2.1.8.zip",
-  "release_notes": "Dark navy code update; runtimes preserved",
-  "version": "2.1.8",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.1.9/XADRAN-Code-v2.1.9.zip",
   "package_type": "code-only",
-  "sha256": "627869d5f3e1111c5130bfdf538cef6f91d9848960b74dd8b03e07bbece64274",
-  "mandatory": true
+  "mandatory": true,
+  "release_notes": "Products, About, Contact, Privacy Policy, Terms and How to use pages",
+  "version": "2.1.9",
+  "sha256": "bc39fa0c485dbafbced1ec3325158cce266355e6b89fe7d9fc419fa489c77b8f"
 }
