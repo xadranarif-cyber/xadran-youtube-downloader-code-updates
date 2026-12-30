@@ -1,8 +1,8 @@
 {
-  "package_type": "code-only",
-  "release_notes": "Use compact Products-style spacing across all public pages while retaining downloader colors",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.2.7/XADRAN-Code-v2.2.7.zip",
-  "version": "2.2.7",
+  "release_notes": "Align public page headers to the top and reduce hero spacing without changing the downloader layout",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.2.8/XADRAN-Code-v2.2.8.zip",
+  "version": "2.2.8",
   "mandatory": true,
-  "sha256": "a2e19df574c4585d1d180d834fc74612190181cf763d177563811085a29b3b7a"
+  "sha256": "6bdd727e4cc33fb8d4b8496326bfb2c1dbf2fd5d1444e681ab32c2a0da2629b6",
+  "package_type": "code-only"
 }
