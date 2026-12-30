@@ -1,8 +1,8 @@
 {
-  "package_type": "code-only",
-  "version": "2.2.0",
-  "release_notes": "Move local processing message into a clearer privacy trust line",
+  "version": "2.2.1",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.2.1/XADRAN-Code-v2.2.1.zip",
   "mandatory": true,
-  "sha256": "2af8051fd934f0faae59629d39f7e2d56f7936ab515db504ec7320376aa78790",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.2.0/XADRAN-Code-v2.2.0.zip"
+  "package_type": "code-only",
+  "sha256": "2490307b643e492aefa0122f34021689856bc13e2e46e41680ba3999ffbc023a",
+  "release_notes": "Remove the processing text from the downloader header and hero"
 }
