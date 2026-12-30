@@ -1,8 +1,8 @@
 {
-  "release_notes": "Reduce excess vertical spacing around the Products page header and hero text",
-  "sha256": "7fe67071e75ed522730d5cab97402f3a68d4e855adc30dcb762a9b8a53af576c",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.2.4/XADRAN-Code-v2.2.4.zip",
   "mandatory": true,
-  "version": "2.2.4",
-  "package_type": "code-only"
+  "sha256": "20709da59a6cf02f317df87beb32b5304015b14b77a47dd3214147469e0165ec",
+  "package_type": "code-only",
+  "version": "2.2.6",
+  "release_notes": "Add Private File Sharer product and compact Products cards",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.2.6/XADRAN-Code-v2.2.6.zip"
 }
