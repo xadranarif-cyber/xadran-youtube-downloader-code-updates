@@ -1,8 +1,8 @@
 {
   "mandatory": true,
-  "sha256": "f37221e62229ceb29e6b801050282d070166baa90013a1c2efb5b30a42b8fa2e",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.1.4/XADRAN-Code-v2.1.4.zip",
-  "release_notes": "White workspace code-only update; runtimes preserved",
-  "version": "2.1.4",
-  "package_type": "code-only"
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.1.5/XADRAN-Code-v2.1.5.zip",
+  "release_notes": "Black workspace code-only update; runtimes preserved",
+  "sha256": "27d41c41174a0302948f2e07857a63e9a1d76028bbfcb3d8807b884234f3956b",
+  "package_type": "code-only",
+  "version": "2.1.5"
 }
