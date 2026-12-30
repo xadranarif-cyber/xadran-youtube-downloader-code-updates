@@ -1,8 +1,8 @@
 {
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.3.2/XADRAN-Code-v2.3.2.zip",
-  "sha256": "03ac3800ce30ab40403b3fc56d7b21963aaa6c0f02f5332a3dd75a9b8ac23ce4",
-  "package_type": "code-only",
+  "version": "2.3.3",
   "mandatory": true,
-  "version": "2.3.2",
-  "release_notes": "Match public tabs to downloader header, typography, background and hero spacing"
+  "release_notes": "Restore the original downloader home styling while keeping shared theme for public pages",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.3.3/XADRAN-Code-v2.3.3.zip",
+  "package_type": "code-only",
+  "sha256": "e56d0820d03ebec06c87ee41ec957382f814a74bfeddcfa10ea7adacedda678d"
 }
