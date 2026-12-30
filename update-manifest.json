@@ -1,8 +1,8 @@
 {
-  "version": "2.3.9",
+  "version": "2.4.0",
   "mandatory": true,
-  "release_notes": "Use a neutral supported-URL placeholder, add one-click URL clearing, and keep clipper entry stable.",
+  "release_notes": "Move the URL clear control inside the input as a small transparent circle.",
   "package_type": "code-only",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.3.9/XADRAN-Code-v2.3.9.zip",
-  "sha256": "858f1f5509a70fa0cc61c82ea47efff9e24f353052cec76429a23a0cab832ba9"
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.4.0/XADRAN-Code-v2.4.0.zip",
+  "sha256": "7cb39395ce7f1951fa2c283eb2af4fbf0df6e0bd12f219acd3604f1842d13d9f"
 }
