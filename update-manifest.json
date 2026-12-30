@@ -1,8 +1,8 @@
 {
-  "sha256": "0b24c4a6e601382a604ae5f4d057b75c4ecb1f74a274eccada8c7c786e7199e6",
+  "release_notes": "Add shared vector 4K/8K availability badges to downloader and clipper",
   "package_type": "code-only",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.3.6/XADRAN-Code-v2.3.6.zip",
-  "release_notes": "Move the shared header slightly below the top and reduce header-to-hero and hero-to-content spacing across all tabs",
-  "mandatory": true,
-  "version": "2.3.6"
+  "version": "2.3.7",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.3.7/XADRAN-Code-v2.3.7.zip",
+  "sha256": "d71cb6d2dbf2ff10271ea717e2cf3be06be61c6b3a9cf261b7b81824e3e17638",
+  "mandatory": true
 }
