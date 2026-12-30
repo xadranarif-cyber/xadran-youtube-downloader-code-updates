@@ -1,8 +1,8 @@
 {
-  "mandatory": true,
-  "version": "2.3.1",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.3.2/XADRAN-Code-v2.3.2.zip",
+  "sha256": "03ac3800ce30ab40403b3fc56d7b21963aaa6c0f02f5332a3dd75a9b8ac23ce4",
   "package_type": "code-only",
-  "release_notes": "Normalize public tab widths, header alignment, typography and card sizing to the downloader layout",
-  "sha256": "67d046bfd7fce869fe5cabfa610c2796c76940caf3bdc70788cff09f37fed7a3",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.3.1/XADRAN-Code-v2.3.1.zip"
+  "mandatory": true,
+  "version": "2.3.2",
+  "release_notes": "Match public tabs to downloader header, typography, background and hero spacing"
 }
