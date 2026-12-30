@@ -1,8 +1,8 @@
 {
-  "release_notes": "Refresh Products page colors, responsive card layout and vector product icons",
-  "package_type": "code-only",
+  "release_notes": "Reduce excess vertical spacing around the Products page header and hero text",
+  "sha256": "7fe67071e75ed522730d5cab97402f3a68d4e855adc30dcb762a9b8a53af576c",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.2.4/XADRAN-Code-v2.2.4.zip",
   "mandatory": true,
-  "sha256": "292bed3179b9b4d4545de7cd2f47a0fcd4319e2287e13ac3e40be5d895adfa13",
-  "version": "2.2.3",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.2.3/XADRAN-Code-v2.2.3.zip"
+  "version": "2.2.4",
+  "package_type": "code-only"
 }
