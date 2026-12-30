@@ -1,8 +1,8 @@
 {
   "mandatory": true,
   "package_type": "code-only",
-  "release_notes": "Restore downloader-sized public pages and keep only Coming soon product cards compact",
-  "version": "2.2.9",
-  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.2.9/XADRAN-Code-v2.2.9.zip",
-  "sha256": "91a7a47b56d3f20cabd9841b17470b14d0a5549d87adc10a03ff96118d64aa70"
+  "version": "2.3.0",
+  "package_url": "https://github.com/xadranarif-cyber/xadran-youtube-downloader-code-updates/releases/download/v2.3.0/XADRAN-Code-v2.3.0.zip",
+  "sha256": "d9cd617b80bd4067d9e706f6d3de3c37b5bb4b59b77da1915d732e29a589325c",
+  "release_notes": "Align public tab spacing and add 4K/8K availability messaging to downloader and clipper"
 }
